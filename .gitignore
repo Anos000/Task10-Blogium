@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кеши Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Логи
+*.log
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# База данных (если локально)
+db.sqlite3
+
+# Файлы pytest
+.pytest_cache/
